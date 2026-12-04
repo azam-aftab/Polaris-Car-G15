@@ -1,0 +1,16 @@
+C:\Users\aditi\source\repos\CARManagement\CARManagement.Domain\bin\Debug\net10.0\CARManagement.Domain.deps.json
+C:\Users\aditi\source\repos\CARManagement\CARManagement.Domain\bin\Debug\net10.0\CARManagement.Domain.runtimeconfig.json
+C:\Users\aditi\source\repos\CARManagement\CARManagement.Domain\bin\Debug\net10.0\CARManagement.Domain.runtimeconfig.dev.json
+C:\Users\aditi\source\repos\CARManagement\CARManagement.Domain\bin\Debug\net10.0\CARManagement.Domain.dll
+C:\Users\aditi\source\repos\CARManagement\CARManagement.Domain\bin\Debug\net10.0\CARManagement.Domain.pdb
+C:\Users\aditi\source\repos\CARManagement\CARManagement.Domain\obj\Debug\net10.0\CARManagement.Domain.csproj.AssemblyReference.cache
+C:\Users\aditi\source\repos\CARManagement\CARManagement.Domain\obj\Debug\net10.0\CARManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aditi\source\repos\CARManagement\CARManagement.Domain\obj\Debug\net10.0\CARManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\aditi\source\repos\CARManagement\CARManagement.Domain\obj\Debug\net10.0\CARManagement.Domain.AssemblyInfo.cs
+C:\Users\aditi\source\repos\CARManagement\CARManagement.Domain\obj\Debug\net10.0\CARManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\aditi\source\repos\CARManagement\CARManagement.Domain\obj\Debug\net10.0\CARManagement.Domain.dll
+C:\Users\aditi\source\repos\CARManagement\CARManagement.Domain\obj\Debug\net10.0\refint\CARManagement.Domain.dll
+C:\Users\aditi\source\repos\CARManagement\CARManagement.Domain\obj\Debug\net10.0\CARManagement.Domain.pdb
+C:\Users\aditi\source\repos\CARManagement\CARManagement.Domain\obj\Debug\net10.0\CARManagement.Domain.genruntimeconfig.cache
+C:\Users\aditi\source\repos\CARManagement\CARManagement.Domain\obj\Debug\net10.0\ref\CARManagement.Domain.dll
+C:\Users\aditi\source\repos\CARManagement\CARManagement.Domain\obj\Debug\net10.0\CARManag.A08249D4.Up2Date

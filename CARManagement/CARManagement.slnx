@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="CARManagement.API/CARManagement.API.csproj" />
+  <Project Path="CARManagement.Application/CARManagement.Application.csproj" />
+  <Project Path="CARManagement.Domain/CARManagement.Domain.csproj" />
+  <Project Path="CARManagement.Infrastructure/CARManagement.Infrastructure.csproj" />
+  <Project Path="CARManagement.Persistence/CARManagement.Persistence.csproj" />
+  <Project Path="CARManagement.Tests/CARManagement.Tests.csproj" />
+</Solution>
