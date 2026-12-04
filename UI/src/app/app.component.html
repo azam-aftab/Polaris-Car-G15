@@ -1,0 +1,51 @@
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<p class="sr-only" aria-live="polite">{{ liveMessage() }}</p>
+
+<div class="app-shell">
+  <header class="app-header">
+    <div class="brand-block">
+      <p class="eyebrow">HCL Polaris workflow</p>
+      <h1>Corrective Action Request</h1>
+      <p class="subtitle">A modern quality workflow workspace for intake, sign-up, review, validation, and closure.</p>
+    </div>
+
+    <div *ngIf="currentUser() as user" class="header-actions" aria-label="Current session">
+      <div class="user-chip">
+        <span class="user-chip__label">Signed in user</span>
+        <span class="user-chip__name">{{ user.name }}</span>
+        <span class="user-chip__meta">{{ user.roles.length ? user.roles.join(', ') : 'No roles assigned' }}</span>
+        <span class="user-chip__meta">{{ user.plant }}</span>
+        <span class="user-chip__meta" *ngIf="tokenValidation().ok; else invalidToken">JWT validated</span>
+        <ng-template #invalidToken>
+          <span class="user-chip__meta user-chip__meta--error">JWT invalid</span>
+        </ng-template>
+      </div>
+
+      <button type="button" class="secondary-button" (click)="signOut()">Sign out</button>
+    </div>
+
+    <div *ngIf="!currentUser()" class="header-actions header-actions--guest" aria-label="Authentication links">
+      <a routerLink="/login" class="secondary-link">Sign in</a>
+      <a routerLink="/signup" class="secondary-link secondary-link--primary">Sign up</a>
+    </div>
+  </header>
+
+  <nav *ngIf="currentUser()" class="primary-nav" aria-label="Primary navigation">
+    <a routerLink="/dashboard" routerLinkActive="is-active" [routerLinkActiveOptions]="{ exact: true }">Dashboard</a>
+    <a routerLink="/cars" routerLinkActive="is-active">CAR list</a>
+    <a routerLink="/cars/new" routerLinkActive="is-active" [routerLinkActiveOptions]="{ exact: true }">Create CAR</a>
+  </nav>
+
+  <section *ngIf="currentUser() && accessToken()" class="token-banner" aria-label="JWT session status">
+    <div>
+      <strong>Session token</strong>
+      <p class="help-text">Client-side JWT-style validation is active for this demo experience.</p>
+    </div>
+    <code>{{ accessToken()!.slice(0, 24) }}...{{ accessToken()!.slice(-12) }}</code>
+  </section>
+
+  <main id="main-content" tabindex="-1">
+    <router-outlet></router-outlet>
+  </main>
+</div>
