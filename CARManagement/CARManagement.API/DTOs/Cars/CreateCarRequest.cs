@@ -6,6 +6,8 @@ public class CreateCarRequest
 
     public string Description { get; set; } = string.Empty;
 
+    public string Source { get; set; } = string.Empty;
+
     public string Severity { get; set; } = string.Empty;
 
     public string Plant { get; set; } = string.Empty;
@@ -14,9 +16,7 @@ public class CreateCarRequest
 
     public string PartNumber { get; set; } = string.Empty;
 
-    public Guid OwnerId { get; set; }
-
-    public Guid ApproverId { get; set; }
+    public string AssignedOwnerId { get; set; } = string.Empty;
 
     public DateTime DueDate { get; set; }
 }

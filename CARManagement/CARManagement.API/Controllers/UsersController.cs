@@ -1,40 +1,46 @@
-﻿using Microsoft.AspNetCore.Authorization;
+﻿using CARManagement.API.DTOs.Cars;
+using CARManagement.API.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace CARManagement.API.Controllers;
 
 [ApiController]
-[Route("api/[controller]")]
+[Route("api/v1/[controller]")]
 [Authorize]
 public class UsersController : ControllerBase
 {
+    private readonly IInMemoryCarManagementStore _store;
+
+    public UsersController(IInMemoryCarManagementStore store)
+    {
+        _store = store;
+    }
+
     [HttpGet]
     public IActionResult GetAll()
     {
-        return Ok();
+        return Ok(_store.GetUsers().Select(MapUser).ToList());
     }
 
     [HttpGet("{id}")]
     public IActionResult GetById(Guid id)
     {
-        return Ok();
+        var user = _store.FindUserById(id);
+        return user is null
+            ? NotFound(Problem(title: "User not found", detail: $"No user exists with id '{id}'.", statusCode: StatusCodes.Status404NotFound))
+            : Ok(MapUser(user));
     }
 
-    [HttpPost]
-    public IActionResult Create()
+    private static UserResponse MapUser(CARManagement.Domain.Entities.User user)
     {
-        return Ok();
-    }
-
-    [HttpPut("{id}")]
-    public IActionResult Update(Guid id)
-    {
-        return Ok();
-    }
-
-    [HttpDelete("{id}")]
-    public IActionResult Delete(Guid id)
-    {
-        return Ok();
+        return new UserResponse
+        {
+            Id = user.Id.ToString(),
+            Name = user.Name,
+            Email = user.Email,
+            Plant = user.Plant,
+            Roles = string.IsNullOrWhiteSpace(user.Role) ? [] : [user.Role]
+        };
     }
 }

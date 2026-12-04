@@ -1,8 +1,8 @@
 import { AsyncPipe, DatePipe, NgFor, NgIf } from '@angular/common';
-import { Component, inject } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule } from '@angular/forms';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
-import { map, switchMap } from 'rxjs';
+import { map, switchMap, tap } from 'rxjs';
 import {
   buildCarQueryParams,
   defaultCarSearchQuery,
@@ -47,7 +47,7 @@ import { CarService } from '../services/car.service';
           <label for="plant">Plant</label>
           <select id="plant" formControlName="plant">
             <option value="All">All</option>
-            <option *ngFor="let option of plantOptions" [value]="option">{{ option }}</option>
+            <option *ngFor="let option of plantOptions()" [value]="option">{{ option }}</option>
           </select>
         </div>
 
@@ -194,7 +194,7 @@ export class CarListComponent {
   private readonly router = inject(Router);
 
   protected currentQuery: CarSearchQuery = defaultCarSearchQuery;
-  protected plantOptions = Array.from(new Set(this.carService.cars().map((car) => car.plant))).sort();
+  protected readonly plantOptions = signal<string[]>([]);
   protected readonly filtersForm = this.formBuilder.nonNullable.group({
     status: defaultCarSearchQuery.status,
     severity: defaultCarSearchQuery.severity,
@@ -225,7 +225,8 @@ export class CarListComponent {
       );
       return query;
     }),
-    switchMap((query) => this.carService.searchCars(query))
+    switchMap((query) => this.carService.searchCars(query)),
+    tap((result) => this.plantOptions.set(result.availablePlants))
   );
 
   protected applyFilters(): void {

@@ -142,25 +142,26 @@ export class CreateCarComponent {
       return;
     }
 
-    const user = this.authService.currentUser();
-    if (!user) {
-      this.submitError.set('Sign in again before creating a CAR.');
+    const validation = this.authService.validateCurrentSession();
+    if (!validation.ok) {
+      this.submitError.set(validation.message);
+      this.liveAnnouncer.announce(validation.message);
       return;
     }
 
     const value = this.form.getRawValue();
-    const createdCar = this.carService.createDraftCar({
+    this.carService.createDraftCar({
       ...value,
-      initiatorId: user.id,
+      initiatorId: validation.user.id,
       rootCause: '',
       correctiveAction: '',
       validationPlan: '',
       closureNotes: ''
+    }).subscribe((createdCar) => {
+      this.submitError.set('');
+      this.liveAnnouncer.announce(`Draft ${createdCar.id} created successfully.`);
+      void this.router.navigate(['/cars', createdCar.id]);
     });
-
-    this.submitError.set('');
-    this.liveAnnouncer.announce(`Draft ${createdCar.id} created successfully.`);
-    void this.router.navigate(['/cars', createdCar.id]);
   }
 
   protected isInvalid(controlName: keyof typeof this.form.controls): boolean {

@@ -478,19 +478,6 @@
           }
         }
       },
-      "Microsoft.Extensions.Configuration/10.0.15": {
-        "dependencies": {
-          "Microsoft.Extensions.Configuration.Abstractions": "10.0.15",
-          "Microsoft.Extensions.Primitives": "10.0.15"
-        },
-        "runtime": {
-          "lib/net10.0/Microsoft.Extensions.Configuration.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1526.53008",
-            "localPath": "Microsoft.Extensions.Configuration.dll"
-          }
-        }
-      },
       "Microsoft.Extensions.Configuration.Abstractions/10.0.15": {
         "dependencies": {
           "Microsoft.Extensions.Primitives": "10.0.15"
@@ -500,19 +487,6 @@
             "assemblyVersion": "10.0.0.0",
             "fileVersion": "10.0.1526.53008",
             "localPath": "Microsoft.Extensions.Configuration.Abstractions.dll"
-          }
-        }
-      },
-      "Microsoft.Extensions.Configuration.Binder/10.0.15": {
-        "dependencies": {
-          "Microsoft.Extensions.Configuration": "10.0.15",
-          "Microsoft.Extensions.Configuration.Abstractions": "10.0.15"
-        },
-        "runtime": {
-          "lib/net10.0/Microsoft.Extensions.Configuration.Binder.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1526.53008",
-            "localPath": "Microsoft.Extensions.Configuration.Binder.dll"
           }
         }
       },
@@ -582,22 +556,6 @@
             "assemblyVersion": "10.0.0.0",
             "fileVersion": "10.0.1526.53008",
             "localPath": "Microsoft.Extensions.Options.dll"
-          }
-        }
-      },
-      "Microsoft.Extensions.Options.ConfigurationExtensions/10.0.15": {
-        "dependencies": {
-          "Microsoft.Extensions.Configuration.Abstractions": "10.0.15",
-          "Microsoft.Extensions.Configuration.Binder": "10.0.15",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.15",
-          "Microsoft.Extensions.Options": "10.0.15",
-          "Microsoft.Extensions.Primitives": "10.0.15"
-        },
-        "runtime": {
-          "lib/net10.0/Microsoft.Extensions.Options.ConfigurationExtensions.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1526.53008",
-            "localPath": "Microsoft.Extensions.Options.ConfigurationExtensions.dll"
           }
         }
       },
@@ -775,7 +733,6 @@
       "CARManagement.Domain/1.0.0": {
         "dependencies": {
           "Microsoft.EntityFrameworkCore": "10.0.15",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "10.0.15",
           "Microsoft.IdentityModel.Tokens": "8.0.1",
           "System.IdentityModel.Tokens.Jwt": "8.0.1"
         },
@@ -892,26 +849,12 @@
       "path": "microsoft.extensions.caching.memory/10.0.15",
       "hashPath": "microsoft.extensions.caching.memory.10.0.15.nupkg.sha512"
     },
-    "Microsoft.Extensions.Configuration/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-XwGgzRlryUvICZbY/oNlR1MbFDYg6gePDoW38RyUis8vEAVKIHvMy9di5dujK6dObbUOQJpHtrjUZ2rU0V7RvQ==",
-      "path": "microsoft.extensions.configuration/10.0.15",
-      "hashPath": "microsoft.extensions.configuration.10.0.15.nupkg.sha512"
-    },
     "Microsoft.Extensions.Configuration.Abstractions/10.0.15": {
       "type": "package",
       "serviceable": true,
       "sha512": "sha512-0vztB/x4zuR/KT82cgTiiw9DqigfT1FjBgq9FjEFvJUgeacjTG4e7hWD2PCRXzL2kWWl/vBAwtXddIRV3AIU6Q==",
       "path": "microsoft.extensions.configuration.abstractions/10.0.15",
       "hashPath": "microsoft.extensions.configuration.abstractions.10.0.15.nupkg.sha512"
-    },
-    "Microsoft.Extensions.Configuration.Binder/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-VOjlZlv9b3woS1TcI8Ts1r2IsmsT7hqkx7o2sMSNzE5fPBGKfhJszlEIhtQVzUz4H8Uw/7Jtuj9x7wGlCUsi2A==",
-      "path": "microsoft.extensions.configuration.binder/10.0.15",
-      "hashPath": "microsoft.extensions.configuration.binder.10.0.15.nupkg.sha512"
     },
     "Microsoft.Extensions.DependencyInjection/10.0.15": {
       "type": "package",
@@ -954,13 +897,6 @@
       "sha512": "sha512-vF3ghTChyyX3BDqRFUurk+fn8vZySFmWHm4vIeeOQbBrjnPqWrr5ceyCb1jrGpMasYdcK9IuJskLVQZWBfNxCg==",
       "path": "microsoft.extensions.options/10.0.15",
       "hashPath": "microsoft.extensions.options.10.0.15.nupkg.sha512"
-    },
-    "Microsoft.Extensions.Options.ConfigurationExtensions/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-yQX7dFAHm9xKBh2TLiA3aTrmOkgEeMRoS7UM/XuVy3CpddaluUXDIMiM8na5q6JMesH8zt3bKIDu/3hkEhVo7Q==",
-      "path": "microsoft.extensions.options.configurationextensions/10.0.15",
-      "hashPath": "microsoft.extensions.options.configurationextensions.10.0.15.nupkg.sha512"
     },
     "Microsoft.Extensions.Primitives/10.0.15": {
       "type": "package",

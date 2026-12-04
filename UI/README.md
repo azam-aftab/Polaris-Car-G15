@@ -4,7 +4,7 @@ Angular 20 standalone demo application for a Corrective Action Request workflow.
 
 ## Features
 
-- Sign-in flow with demo users and route guards
+- Sign-in and sign-up flows with route guards and client-side JWT-style session validation
 - Dashboard with KPI drill-down links into the CAR list
 - Searchable CAR list with query-string-backed filters, sorting, and pagination
 - Create CAR form restricted to the Car Initiator role
@@ -44,4 +44,5 @@ npm test -- --watch=false --browsers=ChromeHeadless
 ## Notes
 
 - The app uses in-memory mock data only; no backend is required.
+- JWT handling in this demo is client-side only and intended for UI workflow simulation, not production security.
 - Angular CLI 20 is installed, but the current machine's Node 26 runtime may produce support warnings because Angular 20 expects an officially supported Node version.

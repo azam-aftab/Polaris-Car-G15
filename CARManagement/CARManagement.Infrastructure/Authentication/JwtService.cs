@@ -18,12 +18,18 @@ public class JwtService : IJwtService
 
     public string GenerateToken(User user)
     {
-        var claims = new[]
+        var claims = new List<Claim>
         {
-            new Claim(ClaimTypes.Name, user.Email),
-            new Claim(ClaimTypes.Role, user.Role),
-            new Claim("UserId", user.Id.ToString())
+            new(ClaimTypes.Name, user.Name),
+            new(ClaimTypes.Email, user.Email),
+            new("Plant", user.Plant),
+            new("UserId", user.Id.ToString())
         };
+
+        if (!string.IsNullOrWhiteSpace(user.Role))
+        {
+            claims.Add(new Claim(ClaimTypes.Role, user.Role));
+        }
 
         byte[] secretKeyBytes = System.Text.Encoding.UTF8.GetBytes(_jwt.Key);
 
@@ -37,11 +43,15 @@ public class JwtService : IJwtService
             issuer: _jwt.Issuer,
             audience: _jwt.Audience,
             claims: claims,
-            expires: DateTime.UtcNow.AddHours(
-                _jwt.ExpiryHours),
+            expires: GetExpiryUtc(),
             signingCredentials: creds);
 
         return new JwtSecurityTokenHandler()
             .WriteToken(token);
+    }
+
+    public DateTime GetExpiryUtc()
+    {
+        return DateTime.UtcNow.AddHours(_jwt.ExpiryHours);
     }
 }

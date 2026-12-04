@@ -208,18 +208,18 @@ export class LoginComponent {
     }
 
     const credentials = this.form.getRawValue();
-    const result = this.authService.signIn(credentials.email ?? '', credentials.password ?? '');
+    this.authService.signIn(credentials.email ?? '', credentials.password ?? '').subscribe((result) => {
+      if (!result.ok) {
+        this.submitError.set(result.message);
+        this.liveAnnouncer.announce(result.message);
+        return;
+      }
 
-    if (!result.ok) {
-      this.submitError.set(result.message);
-      this.liveAnnouncer.announce(result.message);
-      return;
-    }
-
-    this.submitError.set('');
-    this.liveAnnouncer.announce(`Signed in as ${result.user.name}.`);
-    const redirectTo = this.route.snapshot.queryParamMap.get('redirectTo') ?? '/dashboard';
-    void this.router.navigateByUrl(redirectTo);
+      this.submitError.set('');
+      this.liveAnnouncer.announce(`Signed in as ${result.user.name}.`);
+      const redirectTo = this.route.snapshot.queryParamMap.get('redirectTo') ?? '/dashboard';
+      void this.router.navigateByUrl(redirectTo);
+    });
   }
 
   protected isInvalid(controlName: 'email' | 'password'): boolean {

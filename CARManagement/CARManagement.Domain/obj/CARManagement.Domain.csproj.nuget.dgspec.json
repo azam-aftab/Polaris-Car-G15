@@ -1,31 +1,27 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\aditi\\source\\repos\\CARManagement\\CARManagement.Domain\\CARManagement.Domain.csproj": {}
+    "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\CARManagement.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\aditi\\source\\repos\\CARManagement\\CARManagement.Domain\\CARManagement.Domain.csproj": {
+    "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\CARManagement.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aditi\\source\\repos\\CARManagement\\CARManagement.Domain\\CARManagement.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\CARManagement.Domain.csproj",
         "projectName": "CARManagement.Domain",
-        "projectPath": "C:\\Users\\aditi\\source\\repos\\CARManagement\\CARManagement.Domain\\CARManagement.Domain.csproj",
-        "packagesPath": "C:\\Users\\aditi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aditi\\source\\repos\\CARManagement\\CARManagement.Domain\\obj\\",
+        "projectPath": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\CARManagement.Domain.csproj",
+        "packagesPath": "C:\\Users\\mouli\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\aditi\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\NuGet.Config",
+          "C:\\Users\\mouli\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -59,10 +55,6 @@
             "Microsoft.EntityFrameworkCore.Tools": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
-              "target": "Package",
-              "version": "[10.0.15, )"
-            },
-            "Microsoft.Extensions.Options.ConfigurationExtensions": {
               "target": "Package",
               "version": "[10.0.15, )"
             },

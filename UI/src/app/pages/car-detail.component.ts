@@ -8,6 +8,7 @@ import { Attachment, TransitionDefinition } from '../models';
 import { AuthService } from '../services/auth.service';
 import { CarService } from '../services/car.service';
 import { LiveAnnouncerService } from '../services/live-announcer.service';
+import { catchError, of } from 'rxjs';
 
 @Component({
   selector: 'app-car-detail',
@@ -192,7 +193,7 @@ export class CarDetailComponent {
 
   private readonly carId = this.route.snapshot.paramMap.get('id') ?? '';
 
-  protected readonly car = computed(() => this.carService.getCarById(this.carId));
+  protected readonly car = signal<import('../models').Car | null>(null);
   protected readonly transitions = computed<TransitionDefinition[]>(() => {
     const currentCar = this.car();
     const currentUser = this.authService.currentUser();
@@ -210,15 +211,19 @@ export class CarDetailComponent {
   };
 
   constructor() {
-    const currentCar = this.car();
-    if (currentCar) {
-      this.draft = {
-        rootCause: currentCar.rootCause,
-        correctiveAction: currentCar.correctiveAction,
-        validationPlan: currentCar.validationPlan,
-        closureNotes: currentCar.closureNotes
-      };
-    }
+    this.carService.getCarById(this.carId).pipe(
+      catchError(() => of(null))
+    ).subscribe((currentCar) => {
+      this.car.set(currentCar);
+      if (currentCar) {
+        this.draft = {
+          rootCause: currentCar.rootCause,
+          correctiveAction: currentCar.correctiveAction,
+          validationPlan: currentCar.validationPlan,
+          closureNotes: currentCar.closureNotes
+        };
+      }
+    });
   }
 
   protected isEditable(step: 'Root Cause' | 'Corrective Action' | 'Validation' | 'Closed'): boolean {
@@ -238,15 +243,20 @@ export class CarDetailComponent {
   }
 
   protected saveDraft(): void {
-    const user = this.authService.currentUser();
+    const validation = this.authService.validateCurrentSession();
     const currentCar = this.car();
 
-    if (!user || !currentCar) {
+    if (!validation.ok || !currentCar) {
+      if (!validation.ok) {
+        this.liveAnnouncer.announce(validation.message);
+      }
       return;
     }
 
-    this.carService.updateCarFields(currentCar.id, this.draft, user.name);
-    this.liveAnnouncer.announce(`Saved workflow notes for ${currentCar.id}.`);
+    this.carService.updateCarFields(currentCar.id, this.draft).subscribe((updatedCar) => {
+      this.car.set(updatedCar);
+      this.liveAnnouncer.announce(`Saved workflow notes for ${updatedCar.id}.`);
+    });
   }
 
   protected transitionCommentRequired(): boolean {
@@ -254,10 +264,13 @@ export class CarDetailComponent {
   }
 
   protected applyTransition(transition: TransitionDefinition): void {
-    const user = this.authService.currentUser();
+    const validation = this.authService.validateCurrentSession();
     const currentCar = this.car();
 
-    if (!user || !currentCar) {
+    if (!validation.ok || !currentCar) {
+      if (!validation.ok) {
+        this.liveAnnouncer.announce(validation.message);
+      }
       return;
     }
 
@@ -269,17 +282,22 @@ export class CarDetailComponent {
     }
 
     this.transitionError.set('');
-    this.carService.applyTransition(currentCar.id, user, transition.targetStatus, comment || undefined);
-    this.transitionComment = '';
-    this.liveAnnouncer.announce(`${currentCar.id} moved to ${transition.targetStatus}.`);
+    this.carService.applyTransition(currentCar.id, transition.targetStatus, comment || undefined).subscribe((updatedCar) => {
+      this.car.set(updatedCar);
+      this.transitionComment = '';
+      this.liveAnnouncer.announce(`${updatedCar.id} moved to ${transition.targetStatus}.`);
+    });
   }
 
   protected addAttachment(): void {
-    const user = this.authService.currentUser();
+    const validation = this.authService.validateCurrentSession();
     const currentCar = this.car();
     const fileName = this.attachmentName.trim() || 'new-evidence.pdf';
 
-    if (!user || !currentCar) {
+    if (!validation.ok || !currentCar) {
+      if (!validation.ok) {
+        this.liveAnnouncer.announce(validation.message);
+      }
       return;
     }
 
@@ -292,12 +310,14 @@ export class CarDetailComponent {
       fileName,
       sizeMb: 12.4,
       uploadedAt: new Date().toISOString(),
-      uploadedBy: user.name
+      uploadedBy: validation.user.name
     };
 
-    this.carService.addAttachment(currentCar.id, attachment, user.name);
-    this.attachmentName = '';
-    this.liveAnnouncer.announce(`Attachment ${fileName} uploaded.`);
+    this.carService.addAttachment(currentCar.id, fileName).subscribe((updatedCar) => {
+      this.car.set(updatedCar);
+      this.attachmentName = '';
+      this.liveAnnouncer.announce(`Attachment ${fileName} uploaded.`);
+    });
     setTimeout(() => this.uploadProgress.set(0), 600);
   }
 
@@ -306,15 +326,20 @@ export class CarDetailComponent {
   }
 
   protected removeAttachment(attachment: Attachment): void {
-    const user = this.authService.currentUser();
+    const validation = this.authService.validateCurrentSession();
     const currentCar = this.car();
 
-    if (!user || !currentCar) {
+    if (!validation.ok || !currentCar) {
+      if (!validation.ok) {
+        this.liveAnnouncer.announce(validation.message);
+      }
       return;
     }
 
-    this.carService.removeAttachment(currentCar.id, attachment.id, user.name);
-    this.liveAnnouncer.announce(`Attachment ${attachment.fileName} removed.`);
+    this.carService.removeAttachment(currentCar.id, attachment.id).subscribe((updatedCar) => {
+      this.car.set(updatedCar);
+      this.liveAnnouncer.announce(`Attachment ${attachment.fileName} removed.`);
+    });
   }
 
   protected goBack(): void {

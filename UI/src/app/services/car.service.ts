@@ -1,6 +1,19 @@
+import { HttpClient, HttpParams } from '@angular/common/http';
 import { Injectable, computed, inject, signal } from '@angular/core';
-import { delay, map, of } from 'rxjs';
-import { emptyDashboardSummary, initialCars } from '../data/mock-data';
+import { Observable, map, tap } from 'rxjs';
+import {
+  AddAttachmentApiRequest,
+  ApiAttachment,
+  ApiCar,
+  ApiCarSearchResponse,
+  ApiDashboardSummaryResponse,
+  ApiHistoryEntry,
+  ApiUser,
+  CarTransitionApiRequest,
+  CreateCarApiRequest,
+  UpdateCarNotesApiRequest
+} from '../api.models';
+import { apiConfig } from '../api.config';
 import {
   Attachment,
   Car,
@@ -10,148 +23,123 @@ import {
   DashboardSummary,
   HistoryEntry,
   TransitionDefinition,
-  User
+  User,
+  UserRole
 } from '../models';
-import { AuthService } from './auth.service';
 
 const terminalStatuses: CarStatus[] = ['Closed', 'Cancelled'];
+const emptyDashboardSummary: DashboardSummary = {
+  statusCounts: {
+    Draft: 0,
+    Open: 0,
+    'Root Cause': 0,
+    'Corrective Action': 0,
+    Validation: 0,
+    Closed: 0,
+    Cancelled: 0
+  },
+  severityCounts: {
+    Low: 0,
+    Medium: 0,
+    High: 0,
+    Critical: 0
+  },
+  overdueCount: 0,
+  total: 0
+};
 
 @Injectable({ providedIn: 'root' })
 export class CarService {
-  private readonly carsSignal = signal<Car[]>(initialCars);
-  private readonly authService = inject(AuthService);
+  private readonly http = inject(HttpClient);
+  private readonly usersSignal = signal<User[]>([]);
+  private readonly availablePlantsSignal = signal<string[]>([]);
+  private readonly dashboardSummarySignal = signal<DashboardSummary>(this.cloneDashboardSummary());
 
-  readonly cars = this.carsSignal.asReadonly();
-  readonly owners = computed(() => this.authService.users().filter((user) => user.roles.length > 0));
-  readonly dashboardSummary = computed(() => this.buildSummary(this.carsSignal()));
+  readonly owners = computed(() => this.usersSignal().filter((user) => user.roles.length > 0));
+  readonly availablePlants = this.availablePlantsSignal.asReadonly();
+  readonly dashboardSummary = this.dashboardSummarySignal.asReadonly();
 
-  searchCars(query: CarSearchQuery) {
-    return of(this.carsSignal()).pipe(
-      delay(180),
-      map((cars) => this.filterSortAndPage(cars, query))
+  searchCars(query: CarSearchQuery): Observable<CarSearchResult> {
+    return this.http
+      .get<ApiCarSearchResponse>(`${apiConfig.baseUrl}/api/v1/cars`, {
+        params: this.buildSearchParams(query)
+      })
+      .pipe(
+        map((response) => ({
+          items: response.items.map((item) => this.mapApiCar(item)),
+          total: response.total,
+          availablePlants: [...response.availablePlants].sort((left, right) => left.localeCompare(right)),
+          owners: response.owners.map((owner) => this.mapApiUser(owner)).filter((owner) => owner.roles.length > 0)
+        })),
+        tap((result) => {
+          this.availablePlantsSignal.set(result.availablePlants);
+          this.syncUsers(result.owners);
+        })
+      );
+  }
+
+  getCarById(id: string): Observable<Car> {
+    return this.http.get<ApiCar>(`${apiConfig.baseUrl}/api/v1/cars/${encodeURIComponent(id)}`).pipe(map((car) => this.mapApiCar(car)));
+  }
+
+  loadOwners(): Observable<User[]> {
+    return this.http.get<ApiUser[]>(`${apiConfig.baseUrl}/api/v1/users`).pipe(
+      map((users) => users.map((user) => this.mapApiUser(user)).filter((user) => user.roles.length > 0)),
+      tap((users) => this.syncUsers(users))
     );
   }
 
-  getCarById(id: string): Car | undefined {
-    return this.carsSignal().find((car) => car.id === id);
-  }
-
-  getUserName(userId: string): string {
-    return this.authService.users().find((user) => user.id === userId)?.name ?? userId;
-  }
-
-  createDraftCar(input: Omit<Car, 'id' | 'createdAt' | 'status' | 'attachments' | 'history'>): Car {
-    const nextId = `CAR-${1000 + this.carsSignal().length + 1}`;
-    const newCar: Car = {
-      ...input,
-      id: nextId,
-      createdAt: new Date().toISOString().slice(0, 10),
-      status: 'Draft',
-      attachments: [],
-      history: [
-        this.createHistoryEntry(this.getUserName(input.initiatorId), 'Draft created through the fast intake form.')
-      ]
-    };
-
-    this.carsSignal.update((cars) => [newCar, ...cars]);
-    return newCar;
+  createDraftCar(request: CreateCarApiRequest): Observable<Car> {
+    return this.http.post<ApiCar>(`${apiConfig.baseUrl}/api/v1/cars`, request).pipe(map((car) => this.mapApiCar(car)));
   }
 
   updateCarFields(
     id: string,
-    changes: Partial<Pick<Car, 'rootCause' | 'correctiveAction' | 'validationPlan' | 'closureNotes'>>,
-    actorName: string
-  ): Car | undefined {
-    let updatedCar: Car | undefined;
+    changes: Pick<Car, 'rootCause' | 'correctiveAction' | 'validationPlan' | 'closureNotes'>
+  ): Observable<Car> {
+    const request: UpdateCarNotesApiRequest = {
+      rootCause: changes.rootCause,
+      correctiveAction: changes.correctiveAction,
+      validationPlan: changes.validationPlan,
+      closureNotes: changes.closureNotes
+    };
 
-    this.carsSignal.update((cars) =>
-      cars.map((car) => {
-        if (car.id !== id) {
-          return car;
-        }
-
-        updatedCar = {
-          ...car,
-          ...changes,
-          history: [this.createHistoryEntry(actorName, 'Workflow notes updated.'), ...car.history]
-        };
-
-        return updatedCar;
-      })
-    );
-
-    return updatedCar;
+    return this.http.put<ApiCar>(`${apiConfig.baseUrl}/api/v1/cars/${encodeURIComponent(id)}/notes`, request).pipe(map((car) => this.mapApiCar(car)));
   }
 
-  addAttachment(id: string, attachment: Attachment, actorName: string): Car | undefined {
-    let updatedCar: Car | undefined;
+  applyTransition(id: string, targetStatus: CarStatus, comment?: string): Observable<Car> {
+    const request: CarTransitionApiRequest = {
+      targetStatus,
+      comment: comment?.trim() ? comment.trim() : undefined
+    };
 
-    this.carsSignal.update((cars) =>
-      cars.map((car) => {
-        if (car.id !== id) {
-          return car;
-        }
-
-        updatedCar = {
-          ...car,
-          attachments: [attachment, ...car.attachments],
-          history: [this.createHistoryEntry(actorName, `Attachment added: ${attachment.fileName}.`), ...car.history]
-        };
-
-        return updatedCar;
-      })
-    );
-
-    return updatedCar;
+    return this.http
+      .post<ApiCar>(`${apiConfig.baseUrl}/api/v1/cars/${encodeURIComponent(id)}/transitions`, request)
+      .pipe(map((car) => this.mapApiCar(car)));
   }
 
-  removeAttachment(id: string, attachmentId: string, actorName: string): Car | undefined {
-    let updatedCar: Car | undefined;
-
-    this.carsSignal.update((cars) =>
-      cars.map((car) => {
-        if (car.id !== id) {
-          return car;
-        }
-
-        const attachment = car.attachments.find((entry) => entry.id === attachmentId);
-        updatedCar = {
-          ...car,
-          attachments: car.attachments.filter((entry) => entry.id !== attachmentId),
-          history: attachment
-            ? [this.createHistoryEntry(actorName, `Attachment removed: ${attachment.fileName}.`), ...car.history]
-            : car.history
-        };
-
-        return updatedCar;
-      })
-    );
-
-    return updatedCar;
+  addAttachment(id: string, fileName: string): Observable<Car> {
+    const request: AddAttachmentApiRequest = { fileName };
+    return this.http
+      .post<ApiCar>(`${apiConfig.baseUrl}/api/v1/cars/${encodeURIComponent(id)}/attachments`, request)
+      .pipe(map((car) => this.mapApiCar(car)));
   }
 
-  applyTransition(id: string, user: User, targetStatus: CarStatus, comment?: string): Car | undefined {
-    let updatedCar: Car | undefined;
+  removeAttachment(id: string, attachmentId: string): Observable<Car> {
+    return this.http
+      .delete<ApiCar>(`${apiConfig.baseUrl}/api/v1/cars/${encodeURIComponent(id)}/attachments/${encodeURIComponent(attachmentId)}`)
+      .pipe(map((car) => this.mapApiCar(car)));
+  }
 
-    this.carsSignal.update((cars) =>
-      cars.map((car) => {
-        if (car.id !== id) {
-          return car;
-        }
-
-        const message = comment ? `Moved to ${targetStatus}. Comment: ${comment}` : `Moved to ${targetStatus}.`;
-
-        updatedCar = {
-          ...car,
-          status: targetStatus,
-          history: [this.createHistoryEntry(user.name, message), ...car.history]
-        };
-
-        return updatedCar;
-      })
+  loadDashboardSummary(): Observable<DashboardSummary> {
+    return this.http.get<ApiDashboardSummaryResponse>(`${apiConfig.baseUrl}/api/v1/dashboard/summary`).pipe(
+      map((response) => this.mapDashboardSummary(response)),
+      tap((summary) => this.dashboardSummarySignal.set(summary))
     );
+  }
 
-    return updatedCar;
+  getUserName(userId: string): string {
+    return this.usersSignal().find((user) => user.id === userId)?.name ?? userId;
   }
 
   getAllowedTransitions(car: Car, user: User | null): TransitionDefinition[] {
@@ -195,54 +183,130 @@ export class CarService {
     return !terminalStatuses.includes(car.status) && car.dueDate < new Date().toISOString().slice(0, 10);
   }
 
-  private filterSortAndPage(cars: Car[], query: CarSearchQuery): CarSearchResult {
-    const filteredCars = cars
-      .filter((car) => (query.status === 'All' ? true : car.status === query.status))
-      .filter((car) => (query.severity === 'All' ? true : car.severity === query.severity))
-      .filter((car) => (query.plant === 'All' ? true : car.plant === query.plant))
-      .filter((car) => (query.ownerId === 'All' ? true : car.assignedOwnerId === query.ownerId))
-      .filter((car) => (query.overdueOnly ? this.isOverdue(car) : true));
+  private buildSearchParams(query: CarSearchQuery): HttpParams {
+    return new HttpParams()
+      .set('status', query.status)
+      .set('severity', query.severity)
+      .set('plant', query.plant)
+      .set('ownerId', query.ownerId)
+      .set('overdueOnly', String(query.overdueOnly))
+      .set('sortBy', query.sortBy)
+      .set('sortDirection', query.sortDirection)
+      .set('page', String(query.page))
+      .set('pageSize', String(query.pageSize));
+  }
 
-    const sortedCars = [...filteredCars].sort((left, right) => {
-      const comparison = left[query.sortBy].localeCompare(right[query.sortBy]);
-      return query.sortDirection === 'asc' ? comparison : -comparison;
-    });
-
-    const startIndex = (query.page - 1) * query.pageSize;
-    const items = sortedCars.slice(startIndex, startIndex + query.pageSize);
-    const availablePlants = [...new Set(this.carsSignal().map((car) => car.plant))].sort();
-
+  private mapApiCar(car: ApiCar): Car {
     return {
-      items,
-      total: filteredCars.length,
-      availablePlants,
-      owners: this.owners()
+      id: car.id,
+      title: car.title,
+      description: car.description,
+      source: car.source,
+      severity: this.toSeverity(car.severity),
+      plant: car.plant,
+      line: car.line,
+      partNumber: car.partNumber,
+      status: this.toStatus(car.status),
+      createdAt: car.createdAt,
+      dueDate: car.dueDate,
+      assignedOwnerId: car.assignedOwnerId,
+      initiatorId: car.initiatorId,
+      rootCause: car.rootCause,
+      correctiveAction: car.correctiveAction,
+      validationPlan: car.validationPlan,
+      closureNotes: car.closureNotes,
+      attachments: car.attachments.map((attachment) => this.mapAttachment(attachment)),
+      history: car.history.map((entry) => this.mapHistoryEntry(entry))
     };
   }
 
-  private buildSummary(cars: Car[]): DashboardSummary {
-    const summary = {
+  private mapAttachment(attachment: ApiAttachment): Attachment {
+    return {
+      id: attachment.id,
+      fileName: attachment.fileName,
+      sizeMb: attachment.sizeMb,
+      uploadedAt: attachment.uploadedAt,
+      uploadedBy: attachment.uploadedBy
+    };
+  }
+
+  private mapHistoryEntry(entry: ApiHistoryEntry): HistoryEntry {
+    return {
+      id: entry.id,
+      timestamp: entry.timestamp,
+      actor: entry.actor,
+      message: entry.message
+    };
+  }
+
+  private mapApiUser(user: ApiUser): User {
+    return {
+      id: user.id,
+      name: user.name,
+      email: user.email,
+      plant: user.plant,
+      roles: user.roles.filter((role): role is UserRole => this.isUserRole(role))
+    };
+  }
+
+  private mapDashboardSummary(response: ApiDashboardSummaryResponse): DashboardSummary {
+    const summary = this.cloneDashboardSummary();
+    summary.severityCounts.Low = Number(response.severityCounts['Low'] ?? 0);
+    summary.severityCounts.Medium = Number(response.severityCounts['Medium'] ?? 0);
+    summary.severityCounts.High = Number(response.severityCounts['High'] ?? 0);
+    summary.severityCounts.Critical = Number(response.severityCounts['Critical'] ?? 0);
+    summary.overdueCount = response.overdueCount;
+    summary.total = response.total;
+    return summary;
+  }
+
+  private syncUsers(users: User[]): void {
+    this.usersSignal.update((existingUsers) => {
+      const mergedUsers = new Map(existingUsers.map((user) => [user.id, user]));
+      users.forEach((user) => mergedUsers.set(user.id, user));
+      return [...mergedUsers.values()].sort((left, right) => left.name.localeCompare(right.name));
+    });
+  }
+
+  private toStatus(value: string): CarStatus {
+    switch (value) {
+      case 'Draft':
+      case 'Open':
+      case 'Root Cause':
+      case 'Corrective Action':
+      case 'Validation':
+      case 'Closed':
+      case 'Cancelled':
+        return value;
+      default:
+        console.error(`Unexpected CAR status received from API: ${value}`);
+        return 'Draft';
+    }
+  }
+
+  private toSeverity(value: string): Car['severity'] {
+    switch (value) {
+      case 'Low':
+      case 'Medium':
+      case 'High':
+      case 'Critical':
+        return value;
+      default:
+        console.error(`Unexpected CAR severity received from API: ${value}`);
+        return 'Medium';
+    }
+  }
+
+  private isUserRole(value: unknown): value is UserRole {
+    return value === 'CarInitiator' || value === 'CarOwner' || value === 'QualityEngineer' || value === 'Approver';
+  }
+
+  private cloneDashboardSummary(): DashboardSummary {
+    return {
       statusCounts: { ...emptyDashboardSummary.statusCounts },
       severityCounts: { ...emptyDashboardSummary.severityCounts },
       overdueCount: 0,
       total: 0
-    } satisfies DashboardSummary;
-
-    return cars.reduce<DashboardSummary>((state, car) => {
-      state.statusCounts[car.status] += 1;
-      state.severityCounts[car.severity] += 1;
-      state.total += 1;
-      state.overdueCount += this.isOverdue(car) ? 1 : 0;
-      return state;
-    }, summary);
-  }
-
-  private createHistoryEntry(actor: string, message: string): HistoryEntry {
-    return {
-      id: `hist-${globalThis.crypto.randomUUID()}`,
-      timestamp: new Date().toISOString(),
-      actor,
-      message
     };
   }
 }

@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\CARManagement",
+    "\\CARManagement\\CARManagement.API",
+    "\\CARManagement\\CARManagement.API\\Controllers",
+    "\\UI\\src",
+    "\\UI\\src\\app",
+    "\\UI\\src\\app\\components"
+  ],
+  "SelectedNode": "\\CARManagement\\CARManagement.API\\Controllers\\WorkflowController.cs",
+  "PreviewInSolutionExplorer": false
+}

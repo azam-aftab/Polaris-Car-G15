@@ -13,4 +13,6 @@ public class Attachment : BaseEntity
     public string ContentType { get; set; } = string.Empty;
 
     public long FileSize { get; set; }
+
+    public string UploadedBy { get; set; } = string.Empty;
 }

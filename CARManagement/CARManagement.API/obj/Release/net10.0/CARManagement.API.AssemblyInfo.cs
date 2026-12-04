@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CARManagement.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9a82fe63cd3e5c930c67c7c83819395e7b056462a2a7decc5e72c1789e65a265")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+52aca81e729126cd7f0a3c8080ae963ccd237d299746bb20cbcc10f15806ff28")]
 [assembly: System.Reflection.AssemblyProductAttribute("CARManagement.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CARManagement.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
