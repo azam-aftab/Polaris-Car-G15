@@ -1,0 +1,824 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\controllers\\workflowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\controllers\\workflowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\controllers\\attachmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\controllers\\attachmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\dtos\\workflow\\containmentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\dtos\\workflow\\containmentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\dtos\\workflow\\rejectrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\dtos\\workflow\\rejectrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\dtos\\workflow\\correctiveactionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\dtos\\workflow\\correctiveactionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\dtos\\workflow\\rootcauserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\dtos\\workflow\\rootcauserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\dtos\\cars\\carresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\dtos\\cars\\carresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\dtos\\cars\\updatecarrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\dtos\\cars\\updatecarrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\dtos\\cars\\createcarrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\dtos\\cars\\createcarrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\dtos\\auth\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\dtos\\auth\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\dtos\\workflow\\verificationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\dtos\\workflow\\verificationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\controllers\\healthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\controllers\\healthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\controllers\\auditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\controllers\\auditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\carmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\carmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\carmanagement.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\carmanagement.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459592E4-CEAF-A8E3-FD3A-F1C43D44F727}|CARManagement.Persistence\\CARManagement.Persistence.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.persistence\\context\\cardbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{459592E4-CEAF-A8E3-FD3A-F1C43D44F727}|CARManagement.Persistence\\CARManagement.Persistence.csproj|solutionrelative:carmanagement.persistence\\context\\cardbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459592E4-CEAF-A8E3-FD3A-F1C43D44F727}|CARManagement.Persistence\\CARManagement.Persistence.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.persistence\\carmanagement.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{459592E4-CEAF-A8E3-FD3A-F1C43D44F727}|CARManagement.Persistence\\CARManagement.Persistence.csproj|solutionrelative:carmanagement.persistence\\carmanagement.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C047381-B1FA-C78A-CF5E-AE18D03467B9}|CARManagement.Infrastructure\\CARManagement.Infrastructure.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.infrastructure\\carmanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9C047381-B1FA-C78A-CF5E-AE18D03467B9}|CARManagement.Infrastructure\\CARManagement.Infrastructure.csproj|solutionrelative:carmanagement.infrastructure\\carmanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|solutionrelative:carmanagement.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.domain\\entities\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|solutionrelative:carmanagement.domain\\entities\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C047381-B1FA-C78A-CF5E-AE18D03467B9}|CARManagement.Infrastructure\\CARManagement.Infrastructure.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.infrastructure\\authentication\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C047381-B1FA-C78A-CF5E-AE18D03467B9}|CARManagement.Infrastructure\\CARManagement.Infrastructure.csproj|solutionrelative:carmanagement.infrastructure\\authentication\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|solutionrelative:carmanagement.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.domain\\carmanagement.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|solutionrelative:carmanagement.domain\\carmanagement.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.domain\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|solutionrelative:carmanagement.domain\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.domain\\enums\\carstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|solutionrelative:carmanagement.domain\\enums\\carstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.domain\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|solutionrelative:carmanagement.domain\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.domain\\entities\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|solutionrelative:carmanagement.domain\\entities\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.domain\\entities\\attachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DE0F5A-3097-6183-DEF1-177EB903C101}|CARManagement.Domain\\CARManagement.Domain.csproj|solutionrelative:carmanagement.domain\\entities\\attachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\common\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\common\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C047381-B1FA-C78A-CF5E-AE18D03467B9}|CARManagement.Infrastructure\\CARManagement.Infrastructure.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.infrastructure\\authentication\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C047381-B1FA-C78A-CF5E-AE18D03467B9}|CARManagement.Infrastructure\\CARManagement.Infrastructure.csproj|solutionrelative:carmanagement.infrastructure\\authentication\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C047381-B1FA-C78A-CF5E-AE18D03467B9}|CARManagement.Infrastructure\\CARManagement.Infrastructure.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.infrastructure\\authentication\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C047381-B1FA-C78A-CF5E-AE18D03467B9}|CARManagement.Infrastructure\\CARManagement.Infrastructure.csproj|solutionrelative:carmanagement.infrastructure\\authentication\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.api\\enums\\carstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D5202E-8D11-212A-1548-696E17410958}|CARManagement.API\\CARManagement.API.csproj|solutionrelative:carmanagement.api\\enums\\carstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459592E4-CEAF-A8E3-FD3A-F1C43D44F727}|CARManagement.Persistence\\CARManagement.Persistence.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.persistence\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{459592E4-CEAF-A8E3-FD3A-F1C43D44F727}|CARManagement.Persistence\\CARManagement.Persistence.csproj|solutionrelative:carmanagement.persistence\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5740157D-5310-032A-3160-97691247356B}|CARManagement.Tests\\CARManagement.Tests.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.tests\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5740157D-5310-032A-3160-97691247356B}|CARManagement.Tests\\CARManagement.Tests.csproj|solutionrelative:carmanagement.tests\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C047381-B1FA-C78A-CF5E-AE18D03467B9}|CARManagement.Infrastructure\\CARManagement.Infrastructure.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C047381-B1FA-C78A-CF5E-AE18D03467B9}|CARManagement.Infrastructure\\CARManagement.Infrastructure.csproj|solutionrelative:carmanagement.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55CD249-D81A-A54E-A4AF-A11CE6A2BF35}|CARManagement.Application\\CARManagement.Application.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55CD249-D81A-A54E-A4AF-A11CE6A2BF35}|CARManagement.Application\\CARManagement.Application.csproj|solutionrelative:carmanagement.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55CD249-D81A-A54E-A4AF-A11CE6A2BF35}|CARManagement.Application\\CARManagement.Application.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.application\\carmanagement.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D55CD249-D81A-A54E-A4AF-A11CE6A2BF35}|CARManagement.Application\\CARManagement.Application.csproj|solutionrelative:carmanagement.application\\carmanagement.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5740157D-5310-032A-3160-97691247356B}|CARManagement.Tests\\CARManagement.Tests.csproj|c:\\users\\mouli\\source\\repos\\polaris-car-g15\\carmanagement\\carmanagement.tests\\carmanagement.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5740157D-5310-032A-3160-97691247356B}|CARManagement.Tests\\CARManagement.Tests.csproj|solutionrelative:carmanagement.tests\\carmanagement.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CARManagement.Tests",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Tests\\CARManagement.Tests.csproj",
+              "RelativeDocumentMoniker": "CARManagement.Tests\\CARManagement.Tests.csproj",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Tests\\CARManagement.Tests.csproj",
+              "RelativeToolTip": "CARManagement.Tests\\CARManagement.Tests.csproj",
+              "ViewState": "AgIAAA0AAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T11:18:58.178Z",
+              "EditorCaption": "",
+              "OwnerCaption": "CARManagement.Tests"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CARManagement.Application",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Application\\CARManagement.Application.csproj",
+              "RelativeDocumentMoniker": "CARManagement.Application\\CARManagement.Application.csproj",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Application\\CARManagement.Application.csproj",
+              "RelativeToolTip": "CARManagement.Application\\CARManagement.Application.csproj",
+              "ViewState": "AgIAAA0AAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T11:18:52.749Z",
+              "EditorCaption": "",
+              "OwnerCaption": "CARManagement.Application"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Auth\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\DTOs\\Auth\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Auth\\LoginResponse.cs",
+              "RelativeToolTip": "CARManagement.API\\DTOs\\Auth\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:06:05.979Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AttachmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\AttachmentsController.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\Controllers\\AttachmentsController.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\AttachmentsController.cs",
+              "RelativeToolTip": "CARManagement.API\\Controllers\\AttachmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:58:36.896Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WorkflowController.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\WorkflowController.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\Controllers\\WorkflowController.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\WorkflowController.cs",
+              "RelativeToolTip": "CARManagement.API\\Controllers\\WorkflowController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:58:19.855Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateCarRequest.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Cars\\CreateCarRequest.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\DTOs\\Cars\\CreateCarRequest.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Cars\\CreateCarRequest.cs",
+              "RelativeToolTip": "CARManagement.API\\DTOs\\Cars\\CreateCarRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:09:19.497Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RejectRequest.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Workflow\\RejectRequest.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\DTOs\\Workflow\\RejectRequest.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Workflow\\RejectRequest.cs",
+              "RelativeToolTip": "CARManagement.API\\DTOs\\Workflow\\RejectRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:11:01.37Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CorrectiveActionRequest.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Workflow\\CorrectiveActionRequest.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\DTOs\\Workflow\\CorrectiveActionRequest.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Workflow\\CorrectiveActionRequest.cs",
+              "RelativeToolTip": "CARManagement.API\\DTOs\\Workflow\\CorrectiveActionRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:10:37.583Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ContainmentRequest.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Workflow\\ContainmentRequest.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\DTOs\\Workflow\\ContainmentRequest.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Workflow\\ContainmentRequest.cs",
+              "RelativeToolTip": "CARManagement.API\\DTOs\\Workflow\\ContainmentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:10:11.784Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CarsController.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\CarsController.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\Controllers\\CarsController.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\CarsController.cs",
+              "RelativeToolTip": "CARManagement.API\\Controllers\\CarsController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:57:58.71Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RootCauseRequest.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Workflow\\RootCauseRequest.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\DTOs\\Workflow\\RootCauseRequest.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Workflow\\RootCauseRequest.cs",
+              "RelativeToolTip": "CARManagement.API\\DTOs\\Workflow\\RootCauseRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:10:25.181Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CarResponse.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Cars\\CarResponse.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\DTOs\\Cars\\CarResponse.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Cars\\CarResponse.cs",
+              "RelativeToolTip": "CARManagement.API\\DTOs\\Cars\\CarResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:09:44.071Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateCarRequest.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Cars\\UpdateCarRequest.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\DTOs\\Cars\\UpdateCarRequest.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Cars\\UpdateCarRequest.cs",
+              "RelativeToolTip": "CARManagement.API\\DTOs\\Cars\\UpdateCarRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:09:31.973Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Auth\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\DTOs\\Auth\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Auth\\LoginRequest.cs",
+              "RelativeToolTip": "CARManagement.API\\DTOs\\Auth\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:05:48.761Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VerificationRequest.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Workflow\\VerificationRequest.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\DTOs\\Workflow\\VerificationRequest.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\DTOs\\Workflow\\VerificationRequest.cs",
+              "RelativeToolTip": "CARManagement.API\\DTOs\\Workflow\\VerificationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:10:50.23Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuditController.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\AuditController.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\Controllers\\AuditController.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\AuditController.cs",
+              "RelativeToolTip": "CARManagement.API\\Controllers\\AuditController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:58:53.378Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "CARManagement.API\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:59:07.351Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NotificationsController.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\NotificationsController.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\Controllers\\NotificationsController.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\NotificationsController.cs",
+              "RelativeToolTip": "CARManagement.API\\Controllers\\NotificationsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:59:22.645Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "CARManagement.API\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:59:38.5Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HealthController.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\HealthController.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\Controllers\\HealthController.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\HealthController.cs",
+              "RelativeToolTip": "CARManagement.API\\Controllers\\HealthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:59:53.54Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CARManagement.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA0wCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:31:09.489Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CARManagement.API",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\CARManagement.API.csproj",
+              "RelativeDocumentMoniker": "CARManagement.API\\CARManagement.API.csproj",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\CARManagement.API.csproj",
+              "RelativeToolTip": "CARManagement.API\\CARManagement.API.csproj",
+              "ViewState": "AgIAAAwAAAAAAAAAAABBwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T06:28:45.673Z",
+              "EditorCaption": "",
+              "OwnerCaption": "CARManagement.API"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CARManagement.API.http",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\CARManagement.API.http",
+              "RelativeDocumentMoniker": "CARManagement.API\\CARManagement.API.http",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\CARManagement.API.http",
+              "RelativeToolTip": "CARManagement.API\\CARManagement.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T08:51:03.579Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CarDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Persistence\\Context\\CarDbContext.cs",
+              "RelativeDocumentMoniker": "CARManagement.Persistence\\Context\\CarDbContext.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Persistence\\Context\\CarDbContext.cs",
+              "RelativeToolTip": "CARManagement.Persistence\\Context\\CarDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:14:10.779Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CARManagement.Persistence",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Persistence\\CARManagement.Persistence.csproj",
+              "RelativeDocumentMoniker": "CARManagement.Persistence\\CARManagement.Persistence.csproj",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Persistence\\CARManagement.Persistence.csproj",
+              "RelativeToolTip": "CARManagement.Persistence\\CARManagement.Persistence.csproj",
+              "ViewState": "AgIAABMAAAAAAAAAAABBwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T07:13:34.217Z",
+              "EditorCaption": "",
+              "OwnerCaption": "CARManagement.Persistence"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\Program.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Program.cs",
+              "RelativeToolTip": "CARManagement.API\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:24:25.715Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "CARManagement.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\appsettings.json",
+              "RelativeToolTip": "CARManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-04T07:17:36.972Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CARManagement.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Infrastructure\\CARManagement.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "CARManagement.Infrastructure\\CARManagement.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Infrastructure\\CARManagement.Infrastructure.csproj",
+              "RelativeToolTip": "CARManagement.Infrastructure\\CARManagement.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T07:18:36.391Z",
+              "OwnerCaption": "CARManagement.Infrastructure"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "CARManagement.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "CARManagement.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:00:30.486Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\Entities\\Car.cs",
+              "RelativeDocumentMoniker": "CARManagement.Domain\\Entities\\Car.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\Entities\\Car.cs",
+              "RelativeToolTip": "CARManagement.Domain\\Entities\\Car.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:00:43.226Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Infrastructure\\Authentication\\JwtService.cs",
+              "RelativeDocumentMoniker": "CARManagement.Infrastructure\\Authentication\\JwtService.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Infrastructure\\Authentication\\JwtService.cs",
+              "RelativeToolTip": "CARManagement.Infrastructure\\Authentication\\JwtService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAzwCEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:19:05.661Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CARManagement.Domain",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\CARManagement.Domain.csproj",
+              "RelativeDocumentMoniker": "CARManagement.Domain\\CARManagement.Domain.csproj",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\CARManagement.Domain.csproj",
+              "RelativeToolTip": "CARManagement.Domain\\CARManagement.Domain.csproj",
+              "ViewState": "AgIAAA0AAAAAAAAAAABBwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T07:46:30.357Z",
+              "EditorCaption": "",
+              "OwnerCaption": "CARManagement.Domain"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "CARManagement.Domain\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "CARManagement.Domain\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:02:27.851Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "CARManagement.Domain\\Enums\\UserRole.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\Enums\\UserRole.cs",
+              "RelativeToolTip": "CARManagement.Domain\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:04:37.04Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CarStatus.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\Enums\\CarStatus.cs",
+              "RelativeDocumentMoniker": "CARManagement.Domain\\Enums\\CarStatus.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\Enums\\CarStatus.cs",
+              "RelativeToolTip": "CARManagement.Domain\\Enums\\CarStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:04:16.226Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\Entities\\Notification.cs",
+              "RelativeDocumentMoniker": "CARManagement.Domain\\Entities\\Notification.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\Entities\\Notification.cs",
+              "RelativeToolTip": "CARManagement.Domain\\Entities\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:01:26.724Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\Entities\\AuditLog.cs",
+              "RelativeDocumentMoniker": "CARManagement.Domain\\Entities\\AuditLog.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\Entities\\AuditLog.cs",
+              "RelativeToolTip": "CARManagement.Domain\\Entities\\AuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:01:09.937Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Attachment.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\Entities\\Attachment.cs",
+              "RelativeDocumentMoniker": "CARManagement.Domain\\Entities\\Attachment.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Domain\\Entities\\Attachment.cs",
+              "RelativeToolTip": "CARManagement.Domain\\Entities\\Attachment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:00:54.811Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Common\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\Common\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Common\\LoginRequest.cs",
+              "RelativeToolTip": "CARManagement.API\\Common\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:52:17.583Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IJwtService.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Infrastructure\\Authentication\\IJwtService.cs",
+              "RelativeDocumentMoniker": "CARManagement.Infrastructure\\Authentication\\IJwtService.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Infrastructure\\Authentication\\IJwtService.cs",
+              "RelativeToolTip": "CARManagement.Infrastructure\\Authentication\\IJwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:19:19.141Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Infrastructure\\Authentication\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "CARManagement.Infrastructure\\Authentication\\JwtSettings.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Infrastructure\\Authentication\\JwtSettings.cs",
+              "RelativeToolTip": "CARManagement.Infrastructure\\Authentication\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:19:43.911Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CarStatus.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Enums\\CarStatus.cs",
+              "RelativeDocumentMoniker": "CARManagement.API\\Enums\\CarStatus.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.API\\Enums\\CarStatus.cs",
+              "RelativeToolTip": "CARManagement.API\\Enums\\CarStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:08:49.568Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Persistence\\Class1.cs",
+              "RelativeDocumentMoniker": "CARManagement.Persistence\\Class1.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Persistence\\Class1.cs",
+              "RelativeToolTip": "CARManagement.Persistence\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T05:55:29.972Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Tests\\Class1.cs",
+              "RelativeDocumentMoniker": "CARManagement.Tests\\Class1.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Tests\\Class1.cs",
+              "RelativeToolTip": "CARManagement.Tests\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T04:41:24.325Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "CARManagement.Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "CARManagement.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T04:40:54.401Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "CARManagement.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\mouli\\source\\repos\\Polaris-Car-G15\\CARManagement\\CARManagement.Application\\Class1.cs",
+              "RelativeToolTip": "CARManagement.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T04:39:33.304Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
