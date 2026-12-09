@@ -1,0 +1,100 @@
+@baseUrl = http://localhost:5146
+@username = replace-with-provisioned-user
+@password = replace-with-local-password
+@token = replace-with-access-token
+@carId = 00000000-0000-0000-0000-000000000000
+@attachmentId = 00000000-0000-0000-0000-000000000000
+@rowVersion = replace-with-base64-row-version
+
+### Sign in with a locally provisioned account
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{
+  "username": "{{username}}",
+  "password": "{{password}}"
+}
+
+### Get the current user and CAR roles
+GET {{baseUrl}}/api/v1/me
+Authorization: Bearer {{token}}
+
+### Get dashboard counts
+GET {{baseUrl}}/api/v1/cars/summary
+Authorization: Bearer {{token}}
+
+### List CARs with filters, sorting, and paging
+GET {{baseUrl}}/api/v1/cars?status=Open&severity=High&overdue=false&sortBy=dueDate&sortDirection=asc&page=1&pageSize=20
+Authorization: Bearer {{token}}
+
+### Get one CAR and its history
+GET {{baseUrl}}/api/v1/cars/{{carId}}
+Authorization: Bearer {{token}}
+
+### Create a CAR (reuse this Idempotency-Key only for the same request)
+POST {{baseUrl}}/api/v1/cars
+Authorization: Bearer {{token}}
+Idempotency-Key: car-web-http-create-001
+Content-Type: application/json
+
+{
+  "title": "Sample production nonconformance",
+  "description": "A repeatable inspection failure was found on the assembly line.",
+  "source": "ProductionNonconformance",
+  "severity": "High",
+  "plant": "Plant 1",
+  "line": "Assembly 1",
+  "partNumber": "PART-1001"
+}
+
+### Update a draft CAR with its latest RowVersion
+PUT {{baseUrl}}/api/v1/cars/{{carId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "rowVersion": "{{rowVersion}}",
+  "title": "Sample production nonconformance - updated",
+  "description": "Updated description for the sample issue.",
+  "source": "ProductionNonconformance",
+  "severity": "High",
+  "plant": "Plant 1",
+  "line": "Assembly 1",
+  "partNumber": "PART-1001",
+  "ownerId": null,
+  "approverId": null,
+  "dueDate": null,
+  "containmentAction": null,
+  "rootCause": null,
+  "correctiveActionPlan": null,
+  "verificationNotes": null
+}
+
+### Submit a draft CAR for review
+POST {{baseUrl}}/api/v1/cars/{{carId}}/transitions
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "toStatus": "Open"
+}
+
+### Upload a text attachment (replace the CAR ID after creating a CAR)
+POST {{baseUrl}}/api/v1/cars/{{carId}}/attachments
+Authorization: Bearer {{token}}
+Content-Type: multipart/form-data; boundary=carAttachmentBoundary
+
+--carAttachmentBoundary
+Content-Disposition: form-data; name="files"; filename="evidence.txt"
+Content-Type: text/plain
+
+Sample attachment evidence.
+--carAttachmentBoundary--
+
+### Download an attachment
+GET {{baseUrl}}/api/v1/cars/{{carId}}/attachments/{{attachmentId}}
+Authorization: Bearer {{token}}
+
+### Soft-delete an attachment
+DELETE {{baseUrl}}/api/v1/cars/{{carId}}/attachments/{{attachmentId}}
+Authorization: Bearer {{token}}

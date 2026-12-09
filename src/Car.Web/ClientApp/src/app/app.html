@@ -1,0 +1,33 @@
+<header class="app-header">
+  <a class="brand" routerLink="/dashboard" aria-label="CAR home">CAR<span>·</span>Desk</a>
+  @if (auth.isAuthenticated()) {
+    <nav class="main-nav" aria-label="Main navigation">
+      <a routerLink="/dashboard" routerLinkActive="active" ariaCurrentWhenActive="page">Dashboard</a>
+      <a routerLink="/cars" routerLinkActive="active" ariaCurrentWhenActive="page">CAR List</a>
+      @if (canCreate()) {
+        <a routerLink="/cars/new" routerLinkActive="active" ariaCurrentWhenActive="page">New CAR</a>
+      }
+    </nav>
+    <div class="user-menu">
+      <span>{{ auth.currentUser()?.displayName }}</span>
+      <button class="text-button" type="button" (click)="logout()">Sign out</button>
+    </div>
+  }
+</header>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+@if (conflicts.message(); as message) {
+  <div class="conflict-banner" role="alert">
+    <span>{{ message }}</span>
+    <div>
+      <button type="button" class="banner-button" [disabled]="!conflicts.canReload" (click)="conflicts.reload()">Load latest data</button>
+      <button type="button" class="banner-button" (click)="conflicts.dismiss()" aria-label="Dismiss conflict notice">Dismiss</button>
+    </div>
+  </div>
+}
+
+<main id="main-content" class="main-content">
+  <router-outlet />
+</main>
+<footer class="app-footer">CAR workflow · Access is managed by your application role.</footer>
