@@ -1,0 +1,46 @@
+# .NET build output
+**/bin/
+**/obj/
+*.user
+*.suo
+*.cache
+
+# Visual Studio and IDE files
+.vs/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/tasks.json
+
+# Angular and Node.js
+**/node_modules/
+**/.angular/
+**/dist/
+**/coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local configuration, credentials, and environment files
+**/appsettings.Local.json
+**/appsettings.*.Local.json
+**/secrets.json
+.env
+.env.*
+!.env.example
+
+# Runtime data and logs
+**/App_Data/
+**/attachments/
+**/uploads/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+
+# Generated Angular deployment bundle
+/src/Car.Web/wwwroot/

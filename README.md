@@ -2,6 +2,18 @@
 
 Local .NET 10 CAR workflow application with a SQL Server database and Angular client.
 
+## Build the Angular client
+
+The Angular build outputs the API-hosted SPA to the ignored `src/Car.Web/wwwroot`
+directory. Build it before running or publishing the API:
+
+```powershell
+Push-Location src/Car.Web/ClientApp
+npm ci
+npm run build
+Pop-Location
+```
+
 ## Local seed import
 
 Apply the checked-in EF migrations explicitly before importing:
